@@ -131,8 +131,11 @@ Explore other fascinating projects that I have found and Like:
 - [🛍️ **Retail Advisor Crew**](https://github.com/IBM/ibmdotcom-tutorials/tree/main/crew-ai-projects)  
   Enhance retail operations with data-driven AI advice.
   
-- [📰 **Newsletter Generator with GUI Crew**](https://github.com/alejandro-ao/exa-crewai)  
+- [📰 **Newsletter Generator with GUI Crew**](https://github.com/alejandro-ao/exa-crewai)
   Create compelling newsletters using an intuitive AI interface.
+
+- [🧠 **Hindsight – AI Agent Memory for CrewAI**](https://hindsight.vectorize.io)
+  State-of-the-art long-term memory for AI agents by Vectorize. Open source and fully self-hostable, with a native [CrewAI integration](https://hindsight.vectorize.io/integrations). ([GitHub](https://github.com/vectorize-io/hindsight))
 
 
 
